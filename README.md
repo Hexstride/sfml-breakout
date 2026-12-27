@@ -25,4 +25,4 @@ If textures are missing when debugging, set **Project Properties â†’ Debugging â
 
 [game.cpp](SFML/SFML/game.cpp) handles input and play states. Follow the ball and paddle logic in [ball.cpp](SFML/SFML/ball.cpp) and [paddle.cpp](SFML/SFML/paddle.cpp).
 
-See also [Spacewar with SFML](https://github.com/dumpser/sfml-spacewar).
+See also [Spacewar with SFML](https://github.com/Hexstride/sfml-spacewar).
